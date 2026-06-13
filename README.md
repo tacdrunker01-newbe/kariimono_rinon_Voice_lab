@@ -1,0 +1,2 @@
+# kariimono_rinon_Voice_lab
+リノンボイスラボを借りてマイナーチェンジしてるものです、よ。
